@@ -1,0 +1,12 @@
+# FrugalRAG - offline benchmark toolkit
+# Tip for a USB pen drive: run `pip download -r requirements.txt -d wheels/` once
+# while online, then install later with
+# `pip install --no-index --find-links wheels/ -r requirements.txt`.
+ollama>=0.4.0
+psutil>=5.9.0
+pypdf>=4.0.0
+scikit-learn>=1.2.0
+numpy>=1.23.0
+matplotlib>=3.5.0
+streamlit>=1.40.0
+pandas>=1.5.0
